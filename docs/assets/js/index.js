@@ -31,7 +31,7 @@ async function loadRepos() {
     repos = repos.sort((a, b) => a?.name?.toLowerCase().charCodeAt(0) - b?.name?.toLowerCase().charCodeAt(0));
     repos.forEach((repo) => {
       // Skip repositories that are not in the configsWeb list
-      if (!configsWeb.justInclude.includes(repo.name)) {
+      if (configsWeb.justInclude.includes(repo.name)) {
         const card = document.createElement('div');
         card.className = 'flex flex-col justify-between items-center w-64 h-95 bg-gray-100 dark:bg-gray-800 p-4 rounded shadow hover:shadow-lg transition snap-start row-span-1';
         card.innerHTML = `
