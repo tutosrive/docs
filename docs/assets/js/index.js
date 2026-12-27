@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
 async function loadDescription() {
   // Markdown to HTML conversion
   const converter = new showdown.Converter({ tables: true });
-  const readme = await fetch('https://raw.githubusercontent.com/Dev2Forge/docs/refs/heads/main/README.md');
+  const readme = await fetch('https://raw.githubusercontent.com/tutosrive/docs/refs/heads/main/README.md');
   const readmeText = await readme.text();
   const html_readme = converter.makeHtml(readmeText);
 
@@ -23,7 +23,7 @@ async function loadRepos() {
   const container = document.querySelector('#carrusel-repos');
   const configsWeb = await loadConfigs();
   try {
-    const res = await fetch('https://api.github.com/orgs/dev2forge/repos');
+    const res = await fetch('https://api.github.com/users/tutosrive/repos');
     /**
      * @type {Array<String>}
      */
@@ -31,7 +31,7 @@ async function loadRepos() {
     repos = repos.sort((a, b) => a?.name?.toLowerCase().charCodeAt(0) - b?.name?.toLowerCase().charCodeAt(0));
     repos.forEach((repo) => {
       // Skip repositories that are not in the configsWeb list
-      if (!configsWeb.ignoreRepos.includes(repo.name)) {
+      if (!configsWeb.justInclude.includes(repo.name)) {
         const card = document.createElement('div');
         card.className = 'flex flex-col justify-between items-center w-64 h-95 bg-gray-100 dark:bg-gray-800 p-4 rounded shadow hover:shadow-lg transition snap-start row-span-1';
         card.innerHTML = `
