@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://docs.dev2forge.is-a.software</loc>
+    <loc>https://docs.tutosrive.is-a.dev</loc>
     <priority>1.0</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://docs.dev2forge.is-a.software/chromolog/</loc>
+    <loc>https://docs.tutosrive.is-a.dev/chromolog/</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://docs.dev2forge.is-a.software/chromologger/</loc>
+    <loc>https://docs.tutosrive.is-a.dev/chromologger/</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://docs.dev2forge.is-a.software/esrm/</loc>
+    <loc>https://docs.tutosrive.is-a.dev/esrm/</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://docs.dev2forge.is-a.software/pdf2wordx/</loc>
+    <loc>https://docs.tutosrive.is-a.dev/pdf2wordx/</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://docs.dev2forge.is-a.software/sqlazo/</loc>
+    <loc>https://docs.tutosrive.is-a.dev/sqlazo/</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>

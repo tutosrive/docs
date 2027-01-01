@@ -69,7 +69,7 @@ async function loadRepos() {
 }
 
 function fix_name(name) {
-  return name === 'E-SRM' ? 'effect-srm' : name;
+  return name === 'E-SRM' ? 'effect-srm' : `${name}`.toLowerCase();
 }
 
 async function loadConfigs() {
